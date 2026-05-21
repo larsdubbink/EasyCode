@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+
+    --EasyCodeColor: rgb(56, 182, 255);
+    --EasyCodeColorHover: rgb(66, 192, 255);
+
+    --EasyCodeGradient: linear-gradient(
+        135deg,
+        rgb(56, 182, 255),
+        rgb(116, 102, 255)
+    );
+
+}
+
+.bg-easycodecolor {
+
+    background-color: var(--EasyCodeColor);
+
+}
+
+.bg-easycodegradient {
+
+    background: var(--EasyCodeGradient);
+
+}
+
+.bg-easycodecolorhover:hover {
+
+    background-color: var(--EasyCodeColorHover);
+
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}

@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "HTML",
+        "image": "/language-imgs/html.png"
+    },
+    {
+        "id": 2,
+        "name": "CSS",
+        "image": "/language-imgs/css.png"
+    },
+    {
+        "id": 3,
+        "name": "JavaScript",
+        "image": "/language-imgs/js.png"
+    },
+    {
+        "id": 4,
+        "name": "Python",
+        "image": "/language-imgs/python.png"
+    },
+    {
+        "id": 5,
+        "name": "C",
+        "image": "/language-imgs/c.png"
+    },
+    {
+        "id": 6,
+        "name": "C#",
+        "image": "/language-imgs/cs.png"
+    },
+    {
+        "id": 7,
+        "name": "C++",
+        "image": "/language-imgs/cpp.png"
+    }
+]
